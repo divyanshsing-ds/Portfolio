@@ -38,10 +38,10 @@ export const navLinks = [
 
 export const myProjects = [
   {
-    title: 'FoodMenia - Social Food Ordering Platform',
-    desc: 'FoodMenia is a comprehensive social food ordering platform with a multi-role system supporting Admins, Vendors, and Customers. It handles the complete order lifecycle management.',
+    title: 'FoodMenia – Social Food Ordering Platform',
+    desc: 'A scalable MERN stack food ordering platform with AI features and multi-role architecture.',
     subdesc:
-      'Built with React, Node.js, Express, MongoDB, and Gemini AI. It features secure JWT authentication, simulated UPI payments, OTP-based delivery verification, revenue analytics, and AI content generation.',
+      'Features a multi-role system (Admin, Vendor, Customer), secure JWT authentication, simulated UPI payment, OTP-based delivery, and Gemini AI for automated content generation.',
     href: 'https://github.com/divyanshsing-ds/FoodMenia',
     texture: '/textures/project/project1.mp4',
     logo: '/assets/project-logo1.png',
@@ -54,13 +54,17 @@ export const myProjects = [
     tags: [
       { id: 1, name: 'React.js', path: '/assets/react.svg' },
       { id: 2, name: 'TailwindCSS', path: '/assets/tailwindcss.png' },
+      { id: 3, name: 'Node.js', path: '' },
+      { id: 4, name: 'Express', path: '' },
+      { id: 5, name: 'MongoDB', path: '' },
+      { id: 6, name: 'Gemini AI', path: '' },
     ],
   },
   {
     title: 'Learning Management System (LMS)',
-    desc: 'A robust role-based Learning Management System for Admins, Instructors, and Students. Features advanced course and lecture video management capabilities.',
+    desc: 'A full stack LMS platform designed to manage courses, lectures and student performance analytics.',
     subdesc:
-      'Developed using React, Node.js, and PostgreSQL. It incorporates secure REST APIs, JWT authentication, AI-based quiz generation, and detailed student performance analytics.',
+      'Includes role-based access control, course and lecture management, video-based learning, secure JWT authentication, and AI-powered quiz generation.',
     href: 'https://github.com/divyanshsing-ds',
     texture: '/textures/project/project2.mp4',
     logo: '/assets/project-logo2.png',
@@ -69,30 +73,14 @@ export const myProjects = [
       border: '0.2px solid #17293E',
       boxShadow: '0px 0px 60px 0px #2F6DB54D',
     },
-    spotlight: '/assets/spotlight2.png',
+    spotlight: '/LMSimg.png',
     tags: [
       { id: 1, name: 'React.js', path: '/assets/react.svg' },
       { id: 2, name: 'TailwindCSS', path: '/assets/tailwindcss.png' },
-    ],
-  },
-  {
-    title: 'Neura Click - Virtual Mouse System',
-    desc: 'An innovative gesture-controlled virtual mouse system with real-time hand tracking and CNN-based gesture recognition for assistive technology experimentation.',
-    subdesc:
-      'Built with Python, OpenCV, MediaPipe, and CNNs. Includes NLP integration for voice commands and designed for AR/VR adaptability testing.',
-    href: 'https://github.com/divyanshsing-ds',
-    texture: '/textures/project/project3.mp4',
-    logo: '/assets/project-logo3.png',
-    logoStyle: {
-      backgroundColor: '#60f5a1',
-      background:
-        'linear-gradient(0deg, #60F5A150, #60F5A150), linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(208, 213, 221, 0.8) 100%)',
-      border: '0.2px solid rgba(208, 213, 221, 1)',
-      boxShadow: '0px 0px 60px 0px rgba(35, 131, 96, 0.3)',
-    },
-    spotlight: '/assets/spotlight3.png',
-    tags: [
-      { id: 1, name: 'React.js', path: '/assets/react.svg' },
+      { id: 3, name: 'Node.js', path: '' },
+      { id: 4, name: 'PostgreSQL', path: '' },
+      { id: 5, name: 'REST APIs', path: '' },
+      { id: 6, name: 'JWT', path: '' },
     ],
   },
 ];
@@ -122,7 +110,7 @@ export const workExperiences = [
     id: 2,
     name: 'IEEE Student Branch',
     pos: 'Co-Creative Head & Volunteer',
-    duration: '2021 - Present',
+    duration: 'Oct 2022 - Jul 2023',
     title: "Active volunteer in college technical and community events. Organized and managed creative resources for various student branch activities and technical workshops.",
     icon: '/assets/figma.svg',
     animation: 'clapping',

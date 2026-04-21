@@ -1,9 +1,6 @@
 # 🌌 Divyansh.code — High-End Engineering Portfolio
 
 A premium, immersive, and 3D-integrated developer portfolio architected for the modern web. This project serves as a showcase of technical mastery, blending high-performance 3D graphics (Three.js) with sophisticated UI/UX design (Tailwind/GSAP) and a robust backend (Node.js/MongoDB).
-
-![Portfolio Preview](/FMimg.png)
-
 ---
 
 ## 💎 Project Philosophy: "Visual Identity & Architecture"

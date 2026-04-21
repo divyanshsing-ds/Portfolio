@@ -1,13 +1,16 @@
 import { useState, useEffect } from 'react';
 import { navLinks } from '../constants/index.mjs';
+import Magnetic from '../components/Magnetic';
 
 const NavItems = ({ onClick = () => { } }) => (
   <ul className="nav-ul">
     {navLinks.map((item) => (
       <li key={item.id} className="nav-li">
-        <a href={item.href} className="nav-li_a" onClick={onClick}>
-          {item.name}
-        </a>
+        <Magnetic>
+          <a href={item.href} className="nav-li_a" onClick={onClick}>
+            {item.name}
+          </a>
+        </Magnetic>
       </li>
     ))}
   </ul>
@@ -38,7 +41,7 @@ const Navbar = () => {
   return (
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled ? 'bg-black/80 backdrop-blur-lg border-b border-white/5 py-3' : 'bg-transparent py-5'}`}>
       {/* Scroll Progress Bar */}
-      <div className="absolute top-0 left-0 h-[2px] bg-gradient-to-r from-primary via-accent to-primary z-[60] transition-all duration-150 ease-out" style={{ width: `${scrollProgress}%` }} />
+      <div className="absolute top-0 left-0 h-[3px] bg-gradient-to-r from-primary via-accent to-primary z-[60] transition-all duration-150 ease-out shadow-[0_0_15px_#6366f1]" style={{ width: `${scrollProgress}%` }} />
 
       <div className="max-w-7xl mx-auto px-5 sm:px-10">
 

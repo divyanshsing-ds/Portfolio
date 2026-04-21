@@ -15,7 +15,7 @@ const Footer = () => {
                     <div className="flex gap-4">
                         {[
                             { icon: '/assets/github.svg', href: 'https://github.com/divyanshsing-ds', isImg: true },
-                            { icon: '💼', href: 'https://linkedin.com/in/divyansh-singh' },
+                            { icon: '💼', href: 'https://linkedin.com/in/divyansh-singh-35ab3b25a' },
                             { icon: '✉️', href: 'mailto:divyanshsingh.tbsm@gmail.com' }
                         ].map((social, idx) => (
                             <a

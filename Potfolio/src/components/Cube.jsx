@@ -27,7 +27,7 @@ const Cube = ({ ...props }) => {
     });
 
     return (
-        <Float floatIntensity={2}>
+        <Float floatIntensity={3} rotationIntensity={1.5} speed={1.2}>
             <group position={[9, -4, 0]} rotation={[2.6, 0.8, -1.8]} scale={0.74} dispose={null} {...props}>
                 <mesh
                     ref={cubeRef}

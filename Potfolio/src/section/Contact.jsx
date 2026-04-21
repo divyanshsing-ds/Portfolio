@@ -1,9 +1,13 @@
-import { useState } from 'react';
+import { useState, useRef } from 'react';
+import { useGSAP } from '@gsap/react';
+import gsap from 'gsap';
 
 const Contact = () => {
     const [form, setForm] = useState({ name: '', email: '', message: '' });
     const [loading, setLoading] = useState(false);
     const [status, setStatus] = useState(null); // 'success' | 'error' | null
+    const successRef = useRef(null);
+    const iconRef = useRef(null);
 
     const handleChange = ({ target: { name, value } }) => {
         setForm({ ...form, [name]: value });
@@ -40,6 +44,19 @@ const Contact = () => {
         }
     };
 
+    useGSAP(() => {
+        if (status === 'success' && successRef.current) {
+            gsap.fromTo(successRef.current,
+                { opacity: 0 },
+                { opacity: 1, duration: 0.4, ease: 'power2.out' }
+            );
+            gsap.fromTo(iconRef.current,
+                { scale: 0, rotation: -30 },
+                { scale: 1, rotation: 0, duration: 0.6, delay: 0.2, ease: 'back.out(1.7)' }
+            );
+        }
+    }, [status]);
+
     return (
         <section className="c-space my-32" id="contact">
             <div className="flex flex-col gap-4 mb-16">
@@ -59,7 +76,7 @@ const Contact = () => {
                             {[
                                 { label: 'Email', value: 'divyanshsingh.tbsm@gmail.com', icon: '✉️', href: 'mailto:divyanshsingh.tbsm@gmail.com' },
                                 { label: 'Phone', value: '+91 7024792548', icon: '📞', href: 'tel:+917024792548' },
-                                { label: 'LinkedIn', value: 'divyansh-singh', icon: '💼', href: 'https://www.linkedin.com/in/divyansh-singh-29102993d' },
+                                { label: 'LinkedIn', value: 'divyansh-singh', icon: '💼', href: 'https://linkedin.com/in/divyansh-singh-35ab3b25a' },
                                 { label: 'GitHub', value: 'divyanshsing-ds', icon: '💻', href: 'https://github.com/divyanshsing-ds' }
                             ].map((item, idx) => (
                                 <a key={idx} href={item.href} target="_blank" rel="noreferrer" className="flex items-center gap-5 group">
@@ -83,16 +100,17 @@ const Contact = () => {
                         <p className="text-2xl font-bold text-white tracking-tight mb-8">Send a Message</p>
 
                         {status === 'success' && (
-                            <div className="absolute inset-0 bg-black/90 backdrop-blur-md z-20 flex flex-col items-center justify-center p-12 text-center animate-in fade-in duration-500">
-                                <div className="w-20 h-20 bg-accent/20 rounded-full flex items-center justify-center mb-6 border border-accent/20">
-                                    <span className="text-4xl">✅</span>
+                            <div ref={successRef} className="absolute inset-0 bg-black/90 backdrop-blur-md z-20 flex flex-col items-center justify-center p-12 text-center">
+                                <div ref={iconRef} className="w-24 h-24 bg-accent/10 rounded-full flex items-center justify-center mb-6 border border-accent/30 shadow-[0_0_40px_rgba(16,185,129,0.2)]">
+                                    <span className="text-5xl">🚀</span>
                                 </div>
                                 <h3 className="text-white text-3xl font-bold mb-3 tracking-tight">Transmission Successful</h3>
-                                <p className="text-white/50 max-w-sm mb-10">Thank you for reaching out. I have received your message and will respond within 24 hours.</p>
+                                <p className="text-white/50 max-w-sm mb-8">Thank you for reaching out. I have received your message and will respond within 24 hours.</p>
+                                <div className="w-48 h-px bg-gradient-to-r from-transparent via-accent/50 to-transparent mb-8" />
                                 <button
                                     onClick={() => setStatus(null)}
                                     className="btn py-3 px-8">
-                                    Send Another Transmission
+                                    Send Another Message
                                 </button>
                             </div>
                         )}

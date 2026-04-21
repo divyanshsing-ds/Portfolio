@@ -93,7 +93,7 @@ const Projects = () => {
                                     className="cursor-pointer group flex flex-col items-center"
                                 >
                                     <p className={`text-sm md:text-lg font-black uppercase tracking-tighter transition-all duration-300 ${selectedProjectIndex === index ? 'text-white scale-110' : 'text-white/30 group-hover:text-white/60'}`}>
-                                        {index === 0 ? 'FoodMenia' : 'LMS'}
+                                        {project.title.includes('FoodMenia') ? 'FoodMenia' : project.title.includes('LMS') ? 'LMS' : 'Neura Click'}
                                     </p>
                                     <div className={`h-1 mt-1 rounded-full transition-all duration-500 ${selectedProjectIndex === index ? 'w-full bg-white opacity-100' : 'w-0 bg-white/20 opacity-0'}`} />
                                 </div>
